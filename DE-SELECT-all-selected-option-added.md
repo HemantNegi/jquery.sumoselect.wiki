@@ -16,7 +16,7 @@ So here is the code, ive placed select tag inside a span with id par_sumo. Also 
 ```
 $('#par_sumo .SumoSelect .SelectBox').click(function(){
     if($(this).parent().hasClass('open')){
-    $.desel_sumo_multi('#par_sumo', ($(this).attr('title')=='
+    $.desel_sumo_multi('#par_sumo', ($(this).attr('title')==''));
     }
 });
 ```
