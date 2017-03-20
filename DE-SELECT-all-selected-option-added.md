@@ -1,5 +1,3 @@
-# DE-SELECT all selected option added
-
 By:
 
 ![Raheel Hsn](https://avatars2.githubusercontent.com/u/841857?v=3&s=40)
