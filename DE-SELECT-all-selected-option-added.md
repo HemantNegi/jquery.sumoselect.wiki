@@ -30,18 +30,21 @@ $.desel_sumo_multi = function(id, is_empty)
         $(id+' .select-all').hide();
         return false;
     }
+    else
+    {
+        $(id+' .select-all').show();
+    }
 
     $(id+' .select-all').addClass('selected').removeClass('partial');
 
     $(id+' .select-all label').html('De-Select All');
-
     $(id+' .select-all.selected > label').css('color', '#EA5745');
     $(id+' .select-all.selected > span i').css('background-color', '#EA5745');
 
     $(id+' .select-all').click(function(){
     $(this).parent().siblings('.SelectBox').find('span').remove();
     $(this).hide();
-    //$(id+' .btnOk').click(); //auto click Ok button if needed
+    //$(id+' .btnOk').click(); //auto click
     });
 };
 ```
