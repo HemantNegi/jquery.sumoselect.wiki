@@ -11,7 +11,7 @@ I needed a DE-SELECT option so ive created one. Im posting it here so if any bod
 Scenario:
 List has many many options, is preselected with a few of them. So who has the time to scroll down like 100s of them to uncheck the ones checked previously! Furthermore, The SelectAll option on the other hand takes 2 clicks to deselect instead of 1, and its too slow (I guess someone mentioned that it fires event for each checkbox).
 
-So here is the code, ive placed select tag inside a span with id par_sumo. Also the sumo is initialised using selectAll: true:
+So here is the code, ive placed select tag inside a span with id par_sumo. Also the sumo is initialised using `selectAll: true`:
 
 ```
 $('#par_sumo .SumoSelect .SelectBox').click(function(){
