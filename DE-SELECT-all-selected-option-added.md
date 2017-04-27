@@ -42,7 +42,7 @@ $.desel_sumo_multi = function(id, is_empty)
     $(id+' .select-all.selected > span i').css('background-color', '#EA5745');
 
     $(id+' .select-all').click(function(){
-    $(this).parent().siblings('.SelectBox').find('span').remove();
+    $(this).parent().siblings('.SelectBox').find('span').html();
     $(this).hide();
     //$(id+' .btnOk').click(); //auto click
     });
